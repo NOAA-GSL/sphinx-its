@@ -12,6 +12,6 @@ development activities. These systems are used for a wide range of applications,
 including weather forecasting, earth-system modeling, and data analysis.
 
 Refer to the `RDHPCS Systems <https://docs.rdhpcs.noaa.gov/systems/index.html#noaa-rdhpcs-systems>`_
-for a list of the current RDHPCS systems and their specifications, as well as links
+documentation for a list of the current RDHPCS systems and their specifications, as well as links
 to user guides for each system.
 
