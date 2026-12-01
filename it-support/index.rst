@@ -9,3 +9,47 @@ IT Support
 
 Teamwork makes the dream work!
 
+If you have an IT issue, 
+send an email to help.ssg.gsl@noaa.gov to open a ticket, and the ticket 
+will be routed to the appropriate IT personnel to assist you.
+
+ITS used three different support models to assist GSL staff with IT needs. 
+
+Systems Support Group (SSG)
+----------------------------
+
+This team manages incoming tickets and provides Tier 1 IT support, including:
+
+* Shared printers
+* Deskside UPS
+* Data center monitoring
+* Loaner laptops
+* User account management
+* CAC Pin reset
+* Hard drive shredding (SSG will record serial numbers prior to shredding)
+
+GSL IT Infrastructure
+---------------------
+
+This team provides support for IT services used across all of GSL.
+
+   * IT Security
+   * Networking
+   * Storage
+   * Backups
+   * On-prem virtual machine/container infrastructure
+   * Cloud support (AWS, GCP, AZURE)
+   * Desktop/Laptops
+   * Data center facilities maintenance
+   * Data collection/dissemination
+  
+Division embedded IT support
+----------------------------
+
+These individuals are embedded into a Division upon agreement between the Division and ITS.
+
+  **It's not good policy to put a person's name in the docs. Let's talk about 
+  what ought to be here.**
+
+ 
+

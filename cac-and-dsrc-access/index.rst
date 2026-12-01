@@ -17,6 +17,7 @@ You'll find instructions for
 `CAC/PIV Enrollment <https://docs.rdhpcs.noaa.gov/accounts/cac_piv.html#cac-piv-ssh-key-enrollment>`_
 
 .. important::
+
    If you have a new CAC/PIV you must remove the old CAC/PIV from AIM by visiting the 
    `AIM MFA page <https://aim.rdhpcs.noaa.gov/cgi-bin/mfa.pl>`_.
    Once that is done, use the main AIM page above to register your new CAC/PIV.
@@ -25,6 +26,7 @@ DSRC Access
 ===========
 
 .. attention::
+   
    In case of emergency, dial 911.
 
 The David Scaggs Research Center (DSRC) is a NOAA facility located in Boulder, Colorado.
